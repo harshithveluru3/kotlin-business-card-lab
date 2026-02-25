@@ -1,0 +1,43 @@
+// BusinessCard.kt
+// Session 4 Lab – Console-based Business Card using Kotlin
+
+fun main() {
+    printLogo()
+    printDivider()
+    printHeader(
+        name = "John Doe",
+        title = "Android Developer"
+    )
+    printDivider()
+    printContact(
+        phone = "+1 234 567 890",
+        email = "john.doe@email.com",
+        address = "New York, USA"
+    )
+    printDivider()
+}
+
+/* Prints the logo section */
+fun printLogo() {
+    println("*******************************")
+    println("*        MY BUSINESS          *")
+    println("*******************************")
+}
+
+/* Prints a divider line */
+fun printDivider() {
+    println("--------------------------------")
+}
+
+/* Prints the header section */
+fun printHeader(name: String, title: String) {
+    println("Name : $name")
+    println("Title: $title")
+}
+
+/* Prints the contact section */
+fun printContact(phone: String, email: String, address: String) {
+    println("Phone  : $phone")
+    println("Email  : $email")
+    println("Address: $address")
+}
